@@ -1,5 +1,7 @@
 # Assignment 2 — MinHash for Efficient Agent Trajectories
 
+**Code repository:** https://github.com/tonylexfi/comp580-assignment2
+
 Harness Spartacus 0.5.0 (unmodified), MinHash seed 580. **Model used for the reported runs:
 DeepSeek `deepseek-chat`, not the assigned `gemini-3.5-flash-lite`.** The Gemini key available to us is
 on Google's free tier, capped at 15 requests per minute for `gemini-3.5-flash-lite`; the four
